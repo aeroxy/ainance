@@ -126,6 +126,12 @@ h3 {
   margin: 0;
 }
 
+/* The board is columns, which drop the bottom margin of the last panel in
+   each, so the note below it needs a gap of its own. */
+.board + .note {
+  margin-top: 16px;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
